@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BCB",
+    "CMC",
+    "BCB"
+  ],
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "C": "minecraft:charcoal",
+    "M": "minecraft:magma_block"
+  },
+  "result": {
+    "id": "minecraft:warped_fungus_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "royaumes:seal_cendrarch",
+      "minecraft:item_name": {
+        "translate": "item.royaumes.seal_cendrarch",
+        "fallback": "Seal of Cendrarch",
+        "color": "gold"
+      },
+      "minecraft:lore": [
+        {
+          "translate": "item.royaumes.seal_cendrarch.lore1",
+          "fallback": "Right-click in an open area.",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "translate": "item.royaumes.seal_cendrarch.lore2",
+          "fallback": "Awakens the Sylvan Blaze.",
+          "color": "dark_gray",
+          "italic": false
+        }
+      ],
+      "minecraft:rarity": "rare",
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

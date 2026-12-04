@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "royaumes",
+  "version": "${version}",
+  "name": "Les Royaumes Oubliés",
+  "description": "Forgotten Realms: boss fights with telegraphed attacks, unique keys and essences.",
+  "authors": ["TonPseudo"],
+  "license": "MIT",
+  "icon": "assets/royaumes/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.royaumes.RoyaumesOublies"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
